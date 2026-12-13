@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    h2 {
+      color: rgb(0, 140, 255);
+    }
+
+    h3 {
+      color: rgb(0, 140, 255);
+    }
+
+    .myForm {
+      background-color: rgb(0, 179, 255);
+      border-radius: 5px;
+      margin-left: 3px;
+      padding: 15px;
+      width: 160px;
+    }
+
+    button {
+      background-color: rgb(0, 179, 255);
+      margin-top: 15px;
+      border-radius: 3px;
+      width: 75px;
+      height: 30px;
+      border: none;
+    }
+  </style>
+</head>
+</body>
+<!-- <audio controls> 
+  <source src="Moses.mp4"><br>
+</audio>
+<video width="100px" controls>
+   <source src="elections.mp4"><br> 
+  <br>
+  <source src="elections.mp4" type="video/mp4">-->
+
+<h2> WELCOME TO COJAT</h2>
+<B>COJAT stands for CITY OF JESUS ADVANCED TECHNOLOGY.
+  It is a school that train upcoming computer engineersto not just be professionals but to be experts in their domain.
+</B><br>
+<B> To join, you will have to fill the form to be a member of the COJAT company.</B>
+
+<h3>Form</h3>
+<form onsubmit=" return controlInfo()" action="submit.php" class="myForm" name="myForm">
+  <label for="name">StudentNames </label><br>
+  <input type="text" name="name"><br>
+  <label for="tel">StudentTel</label><br>
+  <input type="text" name="tel"><br>
+  <label for="email"> studentEmail</label>
+  <input type="text" name=" email "> <br>
+  Male <input type="radio" value="Male" name="gender">
+  Female <input type="radio" value="Female" name="gender"><br>
+
+  <button class="button">Next</button>
+</form>
+<script>
+  function controlInfo() {
+    let StudentNames = document.forms.myForm.name.value
+    let StudentTel = document.forms.myForm.tel.value
+    let studentEmail = document.forms.myForm.email.value
+    let gender = document.form.myForm.gender.value
+
+    if (StudentNames == "") {
+      alert("please fill your names.")
+      return false;
+    } if (StudentTel == "") {
+      alert("Tel cannot be empty.")
+      return false;
+    } if (StudentEmail == "") {
+      alert("Email cannot be empty")
+      return false;
+    } if (gender == "") {
+      alert(" Gender cannot be empty")
+      return false;
+    }
+
+
+  }
+</script>
+
+
+
+</body>
+
+</html>
